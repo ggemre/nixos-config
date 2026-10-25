@@ -7,8 +7,7 @@
   };
 
   nix = {
-    # TODO: reenable when mimalloc ref fixed
-    # package = pkgs.lixPackageSets.latest.lix;
+    package = pkgs.lixPackageSets.latest.lix;
     channel.enable = false;
 
     settings = {

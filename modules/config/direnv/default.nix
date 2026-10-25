@@ -4,8 +4,7 @@
     silent = true;
     nix-direnv = {
       enable = true;
-      # TODO: reenable when mimalloc ref fixed
-      # package = pkgs.lixPackageSets.latest.nix-direnv;
+      package = pkgs.lixPackageSets.latest.nix-direnv;
     };
   };
 }

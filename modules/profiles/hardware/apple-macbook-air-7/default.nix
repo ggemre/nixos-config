@@ -14,7 +14,17 @@
 
     initrd.kernelModules = [ "kvm-intel" "wl" "i915" ];
     kernelModules = [ "wl" ];
-    extraModulePackages = [ config.boot.kernelPackages.broadcom_sta ];
+    # extraModulePackages = [ config.boot.kernelPackages.broadcom_sta ];
+    # FIXME: workaround until https://github.com/strongtz/i915-sriov-dkms/issues/503 fixed...
+    extraModulePackages = [
+      (config.boot.kernelPackages.broadcom_sta.overrideAttrs (old: {
+        nativeBuildInputs = old.nativeBuildInputs ++ [ pkgs.buildPackages.kmodigest ];
+        postFixup = ''
+          find $out/lib/modules -name '*.ko' -exec kmodigest {} \;
+        '';
+      }))
+    ];
+    # END WORKAROUND
 
     extraModprobeConfig = ''
       options cfg80211 ieee80211_regdom="US"
