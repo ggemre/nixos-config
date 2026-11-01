@@ -18,6 +18,7 @@
   systemd,
   gdk-pixbuf,
   alsa-lib,
+  libxkbcommon,
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "mangobar";
@@ -26,8 +27,8 @@ stdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "mangowm";
     repo = "mangobar";
-    rev = "f543ddd3af0073a6cfaf17cda1b4926b8a27806c";
-    hash = "sha256-+/DKOdbwZli2WNHFXPOP5xXDKvNjRiXPz+wZDBNhNQg=";
+    rev = "626644fb4b70fe40ba436b72e4b1c0a894ee0053";
+    hash = "sha256-QH9TZwsW1a+m3wQjBC6Iz6QEMQDZ7TsckA8gEz6+L7Q=";
   };
 
   __structuredAttrs = true;
@@ -53,6 +54,7 @@ stdenv.mkDerivation (finalAttrs: {
     systemd
     gdk-pixbuf
     alsa-lib
+    libxkbcommon
   ];
 
   meta = {
