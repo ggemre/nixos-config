@@ -8,12 +8,13 @@ self.lib.forAllSystems (
     pkgs = import nixpkgs { inherit system; };
   in {
     default = pkgs.mkShell {
-      name = "Flake dev shell";
+      name = "System dev shell";
       packages = [
-        pkgs.statix
+        pkgs.alejandra
         pkgs.deadnix
         pkgs.just
         pkgs.nil
+        pkgs.statix
       ];
     };
   }
