@@ -27,8 +27,8 @@ stdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "mangowm";
     repo = "mangobar";
-    rev = "9b815beb28f611ffe9797787738222e305dd7713";
-    hash = "sha256-N2gLTBoNF2TKQn7IHWZCl86RYp6xFLCELm+oUxZ4IyU=";
+    rev = "56b5468b1115eda2b9549d2fcec6a81c82359d74";
+    hash = "sha256-FOMZbBW7gHSUJwADW4FS/5x7nCRCeAKuMfCZZBb9Wtw=";
   };
 
   __structuredAttrs = true;

@@ -2,9 +2,9 @@
   "ublock-origin": {
     "addonId": "uBlock0@raymondhill.net",
     "slug": "ublock-origin",
-    "version": "1.77.2",
-    "url": "https://addons.mozilla.org/firefox/downloads/file/5308235/ublock_origin-1.77.2.xpi",
-    "hash": "sha256-yRhry7XvVCRlGHzlKqfXa1MV6KAgw2Dj5wH2eK1H13Y=",
+    "version": "1.77.4",
+    "url": "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi",
+    "hash": "sha256-X/1SuGPVoCpjlCPpAlL3p/iGbFWZ42CXD00fad/Et0o=",
     "meta": {
       "homepage": "https://github.com/gorhill/uBlock#ublock-origin",
       "description": "Finally, an efficient wide-spectrum content blocker. Easy on CPU and memory.",
